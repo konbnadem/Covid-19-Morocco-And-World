@@ -2365,7 +2365,8 @@
         "Last Update": "2020-02-24T23:33:02",
         "Confirmed": "0",
         "Deaths": "0",
-        "Recovered": "0"
+        "Recovered": "0",
+        "marker-color": ""
       },
       "geometry": {
         "type": "Point",
@@ -2381,10 +2382,13 @@
       "properties": {
         "marker-color": "#ff0000",
         "marker-size": "medium",
-        "marker-symbol": "",
+        "marker-symbol": "police",
         "Province/State": "Casablanca",
         "Country/Region": "Kingdom of Morocco",
-        "Last Update": "2020-02-24T23:33:02"
+        "Last Update": "2020-02-24T23:33:02",
+        "Confirmed": 1,
+        "Deaths": 1,
+        "Recovered": 1
       },
       "geometry": {
         "type": "Point",
